@@ -1,4 +1,4 @@
-title:  IEEE CyberSciTech/DASC/PICom/CBDCom 2027
+title:  CyberSciTech/DASC/PICom/CBDCom 2027
 description: CyberSciTech 2027
 
 
@@ -19,3 +19,16 @@ include:
 
 exclude:
   - .sass-cache
+  # Logos of IEEE and of IEEE societies, sections and technical committees.
+  # The 2027 sites must not show them, so the files stay in the repository
+  # but are left out of the published site. Delete a line to publish that
+  # file again.
+  - assets/images/IEEE.png
+  - assets/images/IEEE-Italy.png
+  - assets/images/ieeecs.jpg
+  - assets/images/smclogo.jpg
+  - assets/images/smcitaly.jpg
+  - assets/images/swtclogo.jpg
+  - assets/images/tcsclogo.jpg
+  - assets/images/HI-TC_FormalLogo_50.png
+  - assets/images/HI-TC_FormalLogo_100.png
