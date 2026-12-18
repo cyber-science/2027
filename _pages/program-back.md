@@ -2,6 +2,7 @@
 title: Program
 layout: sub
 permalink: /program/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 --- 
 TBA
 <!-- <h3>Program Agenda</h3>

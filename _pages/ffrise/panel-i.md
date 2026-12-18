@@ -2,6 +2,7 @@
 title: FFRise Panel-I
 layout: sub
 permalink: /ffrise/panel-i/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 ---
 
 <h3 style="text-align: center;">

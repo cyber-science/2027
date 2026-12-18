@@ -2,6 +2,7 @@
 title: Paper Submissions
 layout: subcbd2
 permalink: /cbdcom/papersubmissions/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 ---
 
 <h3>Paper Submissions - IEEE CBDCom 2026</h3>

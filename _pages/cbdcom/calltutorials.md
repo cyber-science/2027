@@ -2,6 +2,7 @@
 title: Call For Tutorials
 layout: subcbd2
 permalink: /cbdcom/calltutorials/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 ---
 
 <h3>Page under construction!</h3>

@@ -2,6 +2,7 @@
 title: Accepted Workshops 
 layout: subdasc2
 permalink: /dasc/acceptworkshops/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 ---
 
 <h3>Workshops - IEEE DASC 2026</h3>

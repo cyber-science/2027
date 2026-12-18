@@ -2,6 +2,7 @@
 title: Call For Papers
 layout: subdasc2
 permalink: /dasc/callpaper/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 ---
 
 <h3>Call For Papers - IEEE DASC 2026 Tracks and Topics</h3>

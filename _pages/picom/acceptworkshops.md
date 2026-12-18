@@ -2,6 +2,7 @@
 title: Accepted Workshops 
 layout: subpi2
 permalink: /picom/acceptworkshops/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 ---
 
 <!-- <h3>Special Session - IEEE PICom 2026</h3>

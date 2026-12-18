@@ -2,6 +2,7 @@
 title: Call For Papers
 layout: subpi2
 permalink: /picom/callpaper/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 ---
 
 <h3>Call For Papers - IEEE PICom 2026 Tracks and Topics</h3>

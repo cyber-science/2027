@@ -2,6 +2,7 @@
 title: Panel
 layout: sub
 permalink: /panel/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 --- 
 TBA
 <!-- <h3>The Panel on Challenges for Generative AI and Hyper Intelligence</h3>

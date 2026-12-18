@@ -2,6 +2,7 @@
 title: FFRise Forum
 layout: sub
 permalink: /ffrise/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 ---
 
 <div style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 1.2em;">

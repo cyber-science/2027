@@ -2,6 +2,7 @@
 title: Program Outline
 layout: sub
 permalink: /outline/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 ---
 
 <style>

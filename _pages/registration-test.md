@@ -1,6 +1,7 @@
 ---
 layout: sub
 permalink: /registration-test/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 ---
 
 

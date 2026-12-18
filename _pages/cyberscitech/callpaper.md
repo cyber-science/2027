@@ -2,6 +2,7 @@
 title: Call For Papers
 layout: subcst2
 permalink: /cyberscitech/callpaper/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 ---
 
 

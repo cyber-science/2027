@@ -2,6 +2,7 @@
 title: Call For Papers
 layout: subcbd2
 permalink: /cbdcom/callpaper/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 ---
 
 <h3>Call For Papers - IEEE CBDCom 2026 Tracks and Topics</h3>

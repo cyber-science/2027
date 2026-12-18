@@ -2,6 +2,7 @@
 title: Call For Workshops and Special Sessions
 layout: subdasc2
 permalink: /dasc/callworkshops/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 ---
 
 <h3>Call For Workshops and Special Sessions - IEEE DASC 2026</h3>

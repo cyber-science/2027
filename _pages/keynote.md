@@ -2,6 +2,7 @@
 title: keynote
 layout: sub
 permalink: /keynote/
+published: false  # earlier-year content that names IEEE; update it for 2027 before deleting this line
 ---
 
 <h3>Keynotes</h3>
